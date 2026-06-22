@@ -1,0 +1,90 @@
+.page {
+  min-height: 100vh;
+  background: #0f172a;
+}
+
+.content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+.heading {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 0.3rem;
+}
+
+.subheading {
+  font-size: 0.9rem;
+  color: #64748b;
+  margin-bottom: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #1e293b;
+  border-radius: 10px;
+  padding: 1.2rem 1.4rem;
+  border: 1px solid #334155;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  border-color: #60a5fa;
+  transform: translateY(-2px);
+}
+
+.userName {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f1f5f9;
+  margin-bottom: 0.25rem;
+}
+
+.userEmail {
+  font-size: 0.82rem;
+  color: #60a5fa;
+  margin-bottom: 0.5rem;
+}
+
+.userCompany {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.profileButton {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.7rem 1.6rem;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.profileButton:hover {
+  background: #2563eb;
+}
+
+.loading {
+  color: #60a5fa;
+  font-size: 1rem;
+  margin-top: 2rem;
+}
+
+.errorMsg {
+  color: #f87171;
+  font-size: 0.95rem;
+  margin-top: 2rem;
+}
